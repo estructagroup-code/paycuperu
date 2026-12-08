@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Paycu Perú — merchandising personalizado y regalos corporativos. Explora el catálogo y prepara tu cotización.">
+<title>Paycu Perú | Merchandising y regalos corporativos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" type="module"></script>
+</head>
+<body>
+<div class="top">✦ &nbsp; Merchandising personalizado y regalos corporativos &nbsp; ✦</div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#inicio" aria-label="Paycu Perú, inicio"><span class="mark" aria-hidden="true">✿</span><span>paycu<small>PERÚ</small></span></a>
+<nav aria-label="Navegación principal"><a href="#catalogo">Catálogo</a><a href="#personalizacion">Personalización</a><a href="#preguntas">Preguntas frecuentes</a></nav>
+<button class="button outline quote-open">Mi cotización <span class="count" aria-label="productos">0</span></button>
+</div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">✦ &nbsp; REGALOS CORPORATIVOS</p>
+<h1>Regalos que<br>hacen <em>marca.</em></h1>
+<p class="intro">Merchandising y regalos corporativos personalizados para darle un toque propio a cada bienvenida, evento y celebración.</p>
+<div class="actions"><a class="button primary" href="#catalogo">Explorar catálogo <span>↗</span></a><button class="button ghost quote-open">Armar cotización <span>→</span></button></div>
+</div>
+<div class="hero-art"><img src="assets/hero-ecologico.webp" alt="Composición de merchandising ecológico con libreta, botella, bolsa de algodón y batería de bambú"><span class="sticker" aria-hidden="true">✦</span><span class="hero-caption">Imagen referencial</span></div>
+</div></section>
+<section class="benefits" aria-label="Opciones para empresas"><div class="wrap benefit-grid">
+<div><span aria-hidden="true">✎</span><div><strong>Personaliza con tu marca</strong><small>Tu logo, colores y mensaje</small></div></div>
+<div><span aria-hidden="true">◇</span><div><strong>Arma tu propio kit</strong><small>Combina productos y empaques</small></div></div>
+<div><span aria-hidden="true">▤</span><div><strong>Cotiza por volumen</strong><small>Indica las unidades que necesitas</small></div></div>
+</div></section>
+<section id="catalogo" class="wrap catalog">
+<p class="eyebrow">✦ &nbsp; CATÁLOGO PAYCU</p>
+<h2>Encuentra el regalo ideal</h2>
+<p>Explora nuestros catálogos de merchandising y agrega los productos que quieras cotizar.</p>
+<label class="catalog-search">Buscar por nombre o código<input id="catalog-search" type="search" placeholder="Ej. bambú o M22"></label>
+<div class="filters" role="group" aria-label="Filtrar productos"></div>
+<p id="results" aria-live="polite"></p>
+<div class="products"></div>
+<button class="button outline more-products" type="button" hidden>Ver más productos</button>
+</section>
+<section id="personalizacion" class="custom"><div class="wrap custom-grid">
+<div><p class="eyebrow">✦ &nbsp; PERSONALIZACIÓN</p><h2>Haz que cada detalle lleve tu marca</h2><p>Cuéntanos para qué ocasión necesitas los regalos y qué productos te interesan. Incluye tu idea de logo, colores o empaque en la cotización.</p><button class="button primary quote-open">Preparar cotización <span>↗</span></button></div>
+<ol><li><strong>Elige los productos</strong><span>Combina los que mejor encajen con tu evento o equipo.</span></li><li><strong>Indica cantidades y fecha</strong><span>Agrega el número de unidades y cuándo las necesitas.</span></li><li><strong>Describe la personalización</strong><span>Anota tus preferencias de diseño y presentación.</span></li></ol>
+</div></section>
+<section id="preguntas" class="wrap faq"><p class="eyebrow">✦ &nbsp; ANTES DE COTIZAR</p><h2>Preguntas frecuentes</h2>
+<details><summary>¿Puedo pedir productos con mi logo?</summary><p>Sí. Indica dónde te gustaría colocar el logo y qué colores usas. Las opciones de personalización dependen del producto.</p></details>
+<details><summary>¿Cómo se calcula el precio?</summary><p>El importe depende del producto, las unidades, la personalización y el empaque. Incluye esos datos al preparar la solicitud.</p></details>
+<details><summary>¿Puedo combinar distintos productos en un kit?</summary><p>Sí. Agrega los productos que te interesan y especifica cómo quieres combinarlos en los detalles de la cotización.</p></details>
+</section>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="#inicio"><span class="mark" aria-hidden="true">✿</span><span>paycu<small>PERÚ</small></span></a><p>Merchandising y regalos corporativos</p><a href="#inicio">Volver al inicio ↑</a></div></footer>
+<dialog id="quote" aria-labelledby="quote-title"><div class="dialog-inner">
+<div class="dialog-head"><h2 id="quote-title">Mi cotización</h2><form method="dialog"><button class="close" aria-label="Cerrar cotización">×</button></form></div>
+<p>Indica cuántas unidades necesitas y agrega los detalles de personalización.</p>
+<div id="selection"></div>
+<form id="quote-form">
+<div class="form-grid"><label>Nombre o empresa<input name="empresa" required autocomplete="organization"></label><label>Correo electrónico<input name="correo" type="email" required autocomplete="email"></label></div>
+<label>Fecha estimada <small>(opcional)</small><input name="fecha" type="date"></label>
+<label>Códigos, cantidades y personalización<textarea name="detalles" rows="3" placeholder="Ej. Libreta Eco 01 × 50, con logo a un color"></textarea></label>
+<button class="button primary" type="submit" value="whatsapp">Continuar en WhatsApp ↗</button>
+<button class="button outline" type="submit" value="download">Descargar solicitud ↓</button>
+<p class="status" role="status"></p>
+</form></div></dialog>
+</body></html>

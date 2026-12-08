@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<title>Administrar catálogo | Paycu Perú</title>
+<link rel="stylesheet" href="../style.css">
+<script defer src="admin.js"></script>
+</head>
+<body class="admin-page">
+<header class="header"><div class="wrap nav"><a class="brand" href="../">paycu<small>PERÚ</small></a><a href="../#catalogo">Ver catálogo ↗</a></div></header>
+<main class="wrap admin-main">
+<h1>Administrar catálogo</h1>
+<p id="message" role="status"></p>
+<form id="login" class="admin-form">
+<p>Conecta el editor con un token de GitHub para este repositorio con permiso <strong>Contents: Read and write</strong>.</p>
+<label>Token de GitHub<input name="token" type="password" autocomplete="off" required></label>
+<button class="button primary">Conectar</button>
+</form>
+<section id="editor" hidden>
+<div class="admin-heading"><button id="add" class="button primary">Agregar producto</button><button id="logout" class="button outline">Cerrar sesión</button></div>
+<label class="catalog-search">Buscar por nombre o código<input id="search" type="search"></label>
+<div class="admin-list" id="list"></div>
+</section>
+<dialog id="product"><div class="dialog-inner">
+<div class="dialog-head"><h2 id="title">Producto</h2><button type="button" class="close" aria-label="Cerrar">×</button></div>
+<p id="save-error" role="alert"></p>
+<form id="edit">
+<label>Nombre<input name="name" maxlength="120" required></label>
+<div class="form-grid"><label>Código<input name="code" maxlength="35" required></label><label>Categoría<input name="category" maxlength="60" list="categories" required></label></div>
+<datalist id="categories"></datalist>
+<label>Precio unitario en soles<input name="price" inputmode="decimal" placeholder="Vacío para mostrar A cotizar"></label>
+<label>Foto del producto<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<button class="button primary">Guardar y publicar</button>
+</form>
+</div></dialog>
+</main>
+</body>
+</html>

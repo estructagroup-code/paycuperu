@@ -1,0 +1,4046 @@
+[
+  {
+    "id": "textil-02-01",
+    "name": "Bolsita de taslan",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M01"
+  },
+  {
+    "id": "textil-02-02",
+    "name": "Bolso de Cambrel con fuelle",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M02"
+  },
+  {
+    "id": "textil-02-03",
+    "name": "Bolso de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M03"
+  },
+  {
+    "id": "textil-02-04",
+    "name": "Bolso Mochila 2 en 1",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M04"
+  },
+  {
+    "id": "textil-02-05",
+    "name": "Morral de Notex",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M05"
+  },
+  {
+    "id": "textil-03-01",
+    "name": "Bolso de tocuyo",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M06"
+  },
+  {
+    "id": "textil-03-02",
+    "name": "Bolsos de Cambrel sin fuelle",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M07"
+  },
+  {
+    "id": "textil-03-03",
+    "name": "Bolson de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M08"
+  },
+  {
+    "id": "textil-03-04",
+    "name": "Lonchera de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M09"
+  },
+  {
+    "id": "textil-03-05",
+    "name": "Lonchera de taslan y neceser de codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M10"
+  },
+  {
+    "id": "textil-03-06",
+    "name": "Neceser de codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M11"
+  },
+  {
+    "id": "textil-03-07",
+    "name": "Morral de Tela mojada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M12"
+  },
+  {
+    "id": "textil-03-08",
+    "name": "Morral de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M13"
+  },
+  {
+    "id": "textil-04-01",
+    "name": "Canguro de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M14"
+  },
+  {
+    "id": "textil-04-02",
+    "name": "Canguro de Codra plastificada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M15"
+  },
+  {
+    "id": "textil-04-03",
+    "name": "Canguro de tela mojada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M16"
+  },
+  {
+    "id": "textil-04-04",
+    "name": "Cartuchera de Codra 01",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M17"
+  },
+  {
+    "id": "textil-04-05",
+    "name": "Cartuchera de Codra 02",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M18"
+  },
+  {
+    "id": "textil-04-06",
+    "name": "Cartuchera de Codra 03",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M19"
+  },
+  {
+    "id": "textil-04-07",
+    "name": "Cartuchera de bull denin",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M20"
+  },
+  {
+    "id": "textil-04-08",
+    "name": "Maletín de Taslan",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M21"
+  },
+  {
+    "id": "textil-04-09",
+    "name": "Maletín de tela mojada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M22"
+  },
+  {
+    "id": "textil-05-01",
+    "name": "Maletín de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M23"
+  },
+  {
+    "id": "textil-05-02",
+    "name": "Maletín de codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M24"
+  },
+  {
+    "id": "textil-05-03",
+    "name": "Maletín de codra plastificada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M25"
+  },
+  {
+    "id": "textil-05-04",
+    "name": "Maletín de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M26"
+  },
+  {
+    "id": "textil-05-05",
+    "name": "Maletín de tela mojada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M27"
+  },
+  {
+    "id": "textil-05-06",
+    "name": "Maletín de codra plastificada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M28"
+  },
+  {
+    "id": "textil-05-07",
+    "name": "Maletín de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M29"
+  },
+  {
+    "id": "textil-05-08",
+    "name": "Maletín de codra 3 cuerpos",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M30"
+  },
+  {
+    "id": "textil-06-01",
+    "name": "Mochila de Codra plastificad",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M31"
+  },
+  {
+    "id": "textil-06-02",
+    "name": "Mochila de codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M32"
+  },
+  {
+    "id": "textil-06-03",
+    "name": "Mochila de codra plastificada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M33"
+  },
+  {
+    "id": "textil-06-04",
+    "name": "Mochila de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M34"
+  },
+  {
+    "id": "textil-06-05",
+    "name": "Mochila de codra plastificada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M35"
+  },
+  {
+    "id": "textil-06-06",
+    "name": "Mochila de tela mojada",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M36"
+  },
+  {
+    "id": "textil-06-07",
+    "name": "Mochila de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M37"
+  },
+  {
+    "id": "textil-06-08",
+    "name": "Mochila de codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M38"
+  },
+  {
+    "id": "textil-06-09",
+    "name": "Mochila de Codra con jalador",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M39"
+  },
+  {
+    "id": "textil-07-01",
+    "name": "Porta CD de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M40"
+  },
+  {
+    "id": "textil-07-02",
+    "name": "Cartapacio de codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M41"
+  },
+  {
+    "id": "textil-07-03",
+    "name": "Porta documentos de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M42"
+  },
+  {
+    "id": "textil-07-04",
+    "name": "Chimpunera de Codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M43"
+  },
+  {
+    "id": "textil-07-05",
+    "name": "Neceser de varón de codra",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M44"
+  },
+  {
+    "id": "textil-07-06",
+    "name": "Maletín de biocuero",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M45"
+  },
+  {
+    "id": "textil-07-07",
+    "name": "Bolsita de cambrel",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M46"
+  },
+  {
+    "id": "textil-07-08",
+    "name": "Bolso cooler LP",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M47"
+  },
+  {
+    "id": "textil-07-09",
+    "name": "Cooler",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M48"
+  },
+  {
+    "id": "textil-08-01",
+    "name": "Bolso pegable",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M49"
+  },
+  {
+    "id": "textil-08-02",
+    "name": "Mochila de taslan",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M50"
+  },
+  {
+    "id": "textil-08-03",
+    "name": "Porta tablet",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M51"
+  },
+  {
+    "id": "textil-08-04",
+    "name": "Kit escolar 08",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M52"
+  },
+  {
+    "id": "textil-08-05",
+    "name": "Lonchera neopreno",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M53"
+  },
+  {
+    "id": "textil-08-06",
+    "name": "Porta botella aislante",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M54"
+  },
+  {
+    "id": "textil-08-07",
+    "name": "Mochilta de Notex",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M55"
+  },
+  {
+    "id": "textil-08-08",
+    "name": "Bolsito para auto",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M56"
+  },
+  {
+    "id": "textil-08-09",
+    "name": "Mochila Colapsible (pág. 8)",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M57"
+  },
+  {
+    "id": "textil-09-01",
+    "name": "Bolso de Yute Plastificado (pág. 9)",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M57"
+  },
+  {
+    "id": "textil-09-02",
+    "name": "Bolso de Yuco",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M58"
+  },
+  {
+    "id": "textil-09-03",
+    "name": "Mochilita de Nylon",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M59"
+  },
+  {
+    "id": "textil-09-04",
+    "name": "Lonchera Cooler de notex",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M60"
+  },
+  {
+    "id": "textil-09-05",
+    "name": "Bolsa de Fibra de Felpa",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M61"
+  },
+  {
+    "id": "textil-09-06",
+    "name": "Mochilita de Algodón",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M62"
+  },
+  {
+    "id": "textil-09-07",
+    "name": "M. de Notex con cinta",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M63"
+  },
+  {
+    "id": "textil-09-08",
+    "name": "M. con malla y cierre",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M64"
+  },
+  {
+    "id": "textil-09-09",
+    "name": "Bolso de Yute",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M65"
+  },
+  {
+    "id": "textil-10-01",
+    "name": "Maletín de Lona",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M66"
+  },
+  {
+    "id": "textil-10-02",
+    "name": "Maletín de Lona",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M67"
+  },
+  {
+    "id": "textil-10-03",
+    "name": "Maletín de Lona",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M68"
+  },
+  {
+    "id": "textil-10-04",
+    "name": "Accesorio textil",
+    "category": "Mochilas, bolsos y maletines",
+    "code": "M69"
+  },
+  {
+    "id": "lap-02-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M01"
+  },
+  {
+    "id": "lap-02-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M02"
+  },
+  {
+    "id": "lap-02-03",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M03"
+  },
+  {
+    "id": "lap-02-04",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M04"
+  },
+  {
+    "id": "lap-02-05",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M05"
+  },
+  {
+    "id": "lap-02-06",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M06"
+  },
+  {
+    "id": "lap-03-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M07"
+  },
+  {
+    "id": "lap-03-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M08"
+  },
+  {
+    "id": "lap-03-03",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M09"
+  },
+  {
+    "id": "lap-03-04",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M10"
+  },
+  {
+    "id": "lap-03-05",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M11"
+  },
+  {
+    "id": "lap-03-06",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M12"
+  },
+  {
+    "id": "lap-03-07",
+    "name": "Lap- Resaltador",
+    "category": "Lapiceros",
+    "code": "M13"
+  },
+  {
+    "id": "lap-03-08",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M14"
+  },
+  {
+    "id": "lap-04-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M15"
+  },
+  {
+    "id": "lap-04-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M16"
+  },
+  {
+    "id": "lap-04-03",
+    "name": "Lápiz Colores",
+    "category": "Lapiceros",
+    "code": "M17"
+  },
+  {
+    "id": "lap-04-04",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M18"
+  },
+  {
+    "id": "lap-04-05",
+    "name": "Lapicero tactil",
+    "category": "Lapiceros",
+    "code": "M19"
+  },
+  {
+    "id": "lap-04-06",
+    "name": "Lápiz Blanco",
+    "category": "Lapiceros",
+    "code": "M20"
+  },
+  {
+    "id": "lap-04-07",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M21"
+  },
+  {
+    "id": "lap-04-08",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M22"
+  },
+  {
+    "id": "lap-04-09",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M23"
+  },
+  {
+    "id": "lap-05-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M24"
+  },
+  {
+    "id": "lap-05-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M25"
+  },
+  {
+    "id": "lap-05-03",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M26"
+  },
+  {
+    "id": "lap-05-04",
+    "name": "Lap-Touch",
+    "category": "Lapiceros",
+    "code": "M27"
+  },
+  {
+    "id": "lap-05-05",
+    "name": "Lap-Touch",
+    "category": "Lapiceros",
+    "code": "M28"
+  },
+  {
+    "id": "lap-05-06",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M29"
+  },
+  {
+    "id": "lap-05-07",
+    "name": "Lap-Touch",
+    "category": "Lapiceros",
+    "code": "M30"
+  },
+  {
+    "id": "lap-05-08",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M31"
+  },
+  {
+    "id": "lap-05-09",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M32"
+  },
+  {
+    "id": "lap-06-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M33"
+  },
+  {
+    "id": "lap-06-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M34"
+  },
+  {
+    "id": "lap-06-03",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M35"
+  },
+  {
+    "id": "lap-06-04",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M36"
+  },
+  {
+    "id": "lap-06-05",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M37"
+  },
+  {
+    "id": "lap-06-06",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M38"
+  },
+  {
+    "id": "lap-06-07",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M39"
+  },
+  {
+    "id": "lap-06-08",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M40"
+  },
+  {
+    "id": "lap-06-09",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M41"
+  },
+  {
+    "id": "lap-07-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M42"
+  },
+  {
+    "id": "lap-07-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M43"
+  },
+  {
+    "id": "lap-07-03",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M44"
+  },
+  {
+    "id": "lap-07-04",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M45"
+  },
+  {
+    "id": "lap-07-05",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M46"
+  },
+  {
+    "id": "lap-07-06",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M47"
+  },
+  {
+    "id": "lap-07-07",
+    "name": "Lap. Resaltador",
+    "category": "Lapiceros",
+    "code": "M48"
+  },
+  {
+    "id": "lap-07-08",
+    "name": "Lap. Resaltador",
+    "category": "Lapiceros",
+    "code": "M49"
+  },
+  {
+    "id": "lap-07-09",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M50"
+  },
+  {
+    "id": "lap-08-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M51"
+  },
+  {
+    "id": "lap-08-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M52"
+  },
+  {
+    "id": "lap-08-03",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M53"
+  },
+  {
+    "id": "lap-08-04",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M54"
+  },
+  {
+    "id": "lap-08-05",
+    "name": "Lap. Colgante",
+    "category": "Lapiceros",
+    "code": "M55"
+  },
+  {
+    "id": "lap-08-06",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M56"
+  },
+  {
+    "id": "lap-08-07",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M57"
+  },
+  {
+    "id": "lap-08-08",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M58"
+  },
+  {
+    "id": "lap-08-09",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M59"
+  },
+  {
+    "id": "lap-09-01",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M60"
+  },
+  {
+    "id": "lap-09-02",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M61"
+  },
+  {
+    "id": "lap-09-03",
+    "name": "Lapiz Publicitario",
+    "category": "Lapiceros",
+    "code": "M62"
+  },
+  {
+    "id": "lap-09-04",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M63"
+  },
+  {
+    "id": "lap-09-05",
+    "name": "Jeringa Resaltador",
+    "category": "Lapiceros",
+    "code": "M64"
+  },
+  {
+    "id": "lap-09-06",
+    "name": "Lap Jeringa",
+    "category": "Lapiceros",
+    "code": "M65"
+  },
+  {
+    "id": "lap-09-07",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "M66"
+  },
+  {
+    "id": "lap-09-08",
+    "name": "lapicero Salud Lap. blanco y negro",
+    "category": "Lapiceros",
+    "code": "M67"
+  },
+  {
+    "id": "lap-10-01",
+    "name": "Lap. retractil",
+    "category": "Lapiceros",
+    "code": "M68"
+  },
+  {
+    "id": "lap-10-02",
+    "name": "Lap. traslúcido",
+    "category": "Lapiceros",
+    "code": "M69"
+  },
+  {
+    "id": "lap-10-03",
+    "name": "Lap. giratorio",
+    "category": "Lapiceros",
+    "code": "M70"
+  },
+  {
+    "id": "lap-10-04",
+    "name": "Metalico Mate",
+    "category": "Lapiceros",
+    "code": "M71"
+  },
+  {
+    "id": "lap-10-05",
+    "name": "Metálico Mate",
+    "category": "Lapiceros",
+    "code": "M72"
+  },
+  {
+    "id": "lap-10-06",
+    "name": "Lap. con atomizador",
+    "category": "Lapiceros",
+    "code": "M73"
+  },
+  {
+    "id": "lap-10-07",
+    "name": "Lap. Eco resaltador",
+    "category": "Lapiceros",
+    "code": "E01"
+  },
+  {
+    "id": "lap-10-08",
+    "name": "Lapicero Ecológico",
+    "category": "Lapiceros",
+    "code": "E02"
+  },
+  {
+    "id": "lap-10-09",
+    "name": "Lapicero Ecológico",
+    "category": "Lapiceros",
+    "code": "E03"
+  },
+  {
+    "id": "lap-11-01",
+    "name": "Lapicero Ecológico",
+    "category": "Lapiceros",
+    "code": "E04"
+  },
+  {
+    "id": "lap-11-02",
+    "name": "Lap. Eco grueso",
+    "category": "Lapiceros",
+    "code": "E05"
+  },
+  {
+    "id": "lap-11-03",
+    "name": "Lap. Resaltador Ejecutivo",
+    "category": "Lapiceros",
+    "code": "E06"
+  },
+  {
+    "id": "lap-11-04",
+    "name": "Lap. Fibra de trigo",
+    "category": "Lapiceros",
+    "code": "E07"
+  },
+  {
+    "id": "lap-11-05",
+    "name": "Lap. Fibra de trigo",
+    "category": "Lapiceros",
+    "code": "E08"
+  },
+  {
+    "id": "lap-11-06",
+    "name": "Lap. Trigo",
+    "category": "Lapiceros",
+    "code": "E09"
+  },
+  {
+    "id": "lap-11-07",
+    "name": "Lapicero ecológico",
+    "category": "Lapiceros",
+    "code": "E10"
+  },
+  {
+    "id": "lap-11-08",
+    "name": "Lapicero ecológico",
+    "category": "Lapiceros",
+    "code": "E11"
+  },
+  {
+    "id": "lap-11-09",
+    "name": "Lapicero de trigo Touch",
+    "category": "Lapiceros",
+    "code": "E12"
+  },
+  {
+    "id": "lap-12-01",
+    "name": "Lap. fibra trigo colores",
+    "category": "Lapiceros",
+    "code": "E13"
+  },
+  {
+    "id": "lap-12-02",
+    "name": "Lap. Trigo",
+    "category": "Lapiceros",
+    "code": "E14"
+  },
+  {
+    "id": "lap-12-03",
+    "name": "Lap. resaltador",
+    "category": "Lapiceros",
+    "code": "E15"
+  },
+  {
+    "id": "lap-12-04",
+    "name": "Lap. Bambú - Trigo",
+    "category": "Lapiceros",
+    "code": "E16"
+  },
+  {
+    "id": "lap-12-05",
+    "name": "Lap. Bambú-trigo touch",
+    "category": "Lapiceros",
+    "code": "E17"
+  },
+  {
+    "id": "lap-12-06",
+    "name": "F. trigo colores",
+    "category": "Lapiceros",
+    "code": "E18"
+  },
+  {
+    "id": "lap-12-07",
+    "name": "Lapicero bambú plástico",
+    "category": "Lapiceros",
+    "code": "E19"
+  },
+  {
+    "id": "lap-12-08",
+    "name": "Lap. Bambú",
+    "category": "Lapiceros",
+    "code": "E20"
+  },
+  {
+    "id": "lap-12-09",
+    "name": "Lap bambú Touch",
+    "category": "Lapiceros",
+    "code": "E21"
+  },
+  {
+    "id": "lap-13-01",
+    "name": "Lapicero ecológico",
+    "category": "Lapiceros",
+    "code": "E22"
+  },
+  {
+    "id": "lap-13-02",
+    "name": "Lapicero ecológico",
+    "category": "Lapiceros",
+    "code": "E23"
+  },
+  {
+    "id": "lap-13-03",
+    "name": "Lapicero",
+    "category": "Lapiceros",
+    "code": "E24"
+  },
+  {
+    "id": "lap-13-04",
+    "name": "Lapicero bambú",
+    "category": "Lapiceros",
+    "code": "E25"
+  },
+  {
+    "id": "lap-13-05",
+    "name": "Lap. Metalico",
+    "category": "Lapiceros",
+    "code": "T01"
+  },
+  {
+    "id": "lap-13-06",
+    "name": "Lap. Metalico",
+    "category": "Lapiceros",
+    "code": "T02"
+  },
+  {
+    "id": "lap-13-07",
+    "name": "Lap. Metalico",
+    "category": "Lapiceros",
+    "code": "T03"
+  },
+  {
+    "id": "lap-13-08",
+    "name": "Lap. Metalico",
+    "category": "Lapiceros",
+    "code": "T04"
+  },
+  {
+    "id": "lap-13-09",
+    "name": "Lapicero giratorio resaltador",
+    "category": "Lapiceros",
+    "code": "T05"
+  },
+  {
+    "id": "lap-13-10",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T06"
+  },
+  {
+    "id": "lap-13-11",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T07"
+  },
+  {
+    "id": "lap-14-01",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T08"
+  },
+  {
+    "id": "lap-14-02",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T09"
+  },
+  {
+    "id": "lap-14-03",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T10"
+  },
+  {
+    "id": "lap-14-04",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T11"
+  },
+  {
+    "id": "lap-14-05",
+    "name": "Lap. Metalico",
+    "category": "Lapiceros",
+    "code": "T12"
+  },
+  {
+    "id": "lap-14-06",
+    "name": "Lap. Metalico",
+    "category": "Lapiceros",
+    "code": "T13"
+  },
+  {
+    "id": "lap-14-07",
+    "name": "Lap. Metalico",
+    "category": "Lapiceros",
+    "code": "T14"
+  },
+  {
+    "id": "lap-14-08",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T15"
+  },
+  {
+    "id": "lap-14-09",
+    "name": "Lap. Metálico -bambú",
+    "category": "Lapiceros",
+    "code": "T16"
+  },
+  {
+    "id": "lap-14-10",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T17"
+  },
+  {
+    "id": "lap-15-01",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T18"
+  },
+  {
+    "id": "lap-15-02",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T19"
+  },
+  {
+    "id": "lap-15-03",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T20"
+  },
+  {
+    "id": "lap-15-04",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T21"
+  },
+  {
+    "id": "lap-15-05",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T22"
+  },
+  {
+    "id": "lap-15-06",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T23"
+  },
+  {
+    "id": "lap-15-07",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T24"
+  },
+  {
+    "id": "lap-15-08",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T25"
+  },
+  {
+    "id": "lap-15-09",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T26"
+  },
+  {
+    "id": "lap-15-10",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T27"
+  },
+  {
+    "id": "lap-15-11",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T28"
+  },
+  {
+    "id": "lap-16-01",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T29"
+  },
+  {
+    "id": "lap-16-02",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T30"
+  },
+  {
+    "id": "lap-16-03",
+    "name": "Lapicero metálico",
+    "category": "Lapiceros",
+    "code": "T31"
+  },
+  {
+    "id": "lap-16-04",
+    "name": "Estuche de tajadores",
+    "category": "Lapiceros",
+    "code": "X01"
+  },
+  {
+    "id": "lap-16-05",
+    "name": "Lapicero huesito",
+    "category": "Lapiceros",
+    "code": "X02"
+  },
+  {
+    "id": "lap-16-06",
+    "name": "Lapicero con atomizador",
+    "category": "Lapiceros",
+    "code": "X03"
+  },
+  {
+    "id": "lap-16-07",
+    "name": "Atomizador en forma de lapicero",
+    "category": "Lapiceros",
+    "code": "X04"
+  },
+  {
+    "id": "lap-16-08",
+    "name": "Lapicero de crema",
+    "category": "Lapiceros",
+    "code": "X05"
+  },
+  {
+    "id": "lap-17-01",
+    "name": "Funda de pana",
+    "category": "Lapiceros",
+    "code": "X06"
+  },
+  {
+    "id": "lap-17-02",
+    "name": "Estuche de lapicero",
+    "category": "Lapiceros",
+    "code": "X07"
+  },
+  {
+    "id": "lap-17-03",
+    "name": "Estuche de cartón",
+    "category": "Lapiceros",
+    "code": "X08"
+  },
+  {
+    "id": "lap-17-04",
+    "name": "Lapiceros Laser, linterna",
+    "category": "Lapiceros",
+    "code": "X09"
+  },
+  {
+    "id": "lap-17-05",
+    "name": "3 funciones",
+    "category": "Lapiceros",
+    "code": "X10"
+  },
+  {
+    "id": "lap-17-06",
+    "name": "4 funciones",
+    "category": "Lapiceros",
+    "code": "X11"
+  },
+  {
+    "id": "lap-17-07",
+    "name": "Lapiceros Laser, linterna touch",
+    "category": "Lapiceros",
+    "code": "X12"
+  },
+  {
+    "id": "lap-17-08",
+    "name": "Lap. Metálico 4 funciones",
+    "category": "Lapiceros",
+    "code": "X13"
+  },
+  {
+    "id": "mug-02-01",
+    "name": "Mug Térmico PC (pág. 2)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M01"
+  },
+  {
+    "id": "mug-02-02",
+    "name": "Auto Mug Classic (pág. 2)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M02"
+  },
+  {
+    "id": "mug-02-03",
+    "name": "Mug Metálico (pág. 2)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M03"
+  },
+  {
+    "id": "mug-02-04",
+    "name": "Mug Plástico de colores (pág. 2)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M04"
+  },
+  {
+    "id": "mug-02-05",
+    "name": "Tomatodo de Trigo (pág. 2)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M05"
+  },
+  {
+    "id": "mug-02-06",
+    "name": "Mug Saker (pág. 2)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M06"
+  },
+  {
+    "id": "mug-03-01",
+    "name": "Mug Acrílico Cuadrado (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M07"
+  },
+  {
+    "id": "mug-03-02",
+    "name": "Mug Acrílico Ovalado (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M08"
+  },
+  {
+    "id": "mug-03-03",
+    "name": "Mug Premium (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M09"
+  },
+  {
+    "id": "mug-03-04",
+    "name": "Mug de Fibra de Trigo (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M10"
+  },
+  {
+    "id": "mug-03-05",
+    "name": "Mug Pass (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M11"
+  },
+  {
+    "id": "mug-03-06",
+    "name": "Mug de F.T Porta Celular (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M12"
+  },
+  {
+    "id": "mug-03-07",
+    "name": "Mug Login (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M13"
+  },
+  {
+    "id": "mug-03-08",
+    "name": "Mug Cass (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M14"
+  },
+  {
+    "id": "mug-03-09",
+    "name": "Mug porcelana con tapa de silicona (pág. 3)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M15"
+  },
+  {
+    "id": "mug-04-01",
+    "name": "Mug oval (pág. 4)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M16"
+  },
+  {
+    "id": "mug-04-02",
+    "name": "Mug de Fribra de Trigo con pita (pág. 4)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M17"
+  },
+  {
+    "id": "mug-04-03",
+    "name": "Mug fibra de trigo ergonómico (pág. 4)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M18"
+  },
+  {
+    "id": "mug-04-04",
+    "name": "Mug fibra de trigo cafetero (pág. 4)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M19"
+  },
+  {
+    "id": "mug-04-05",
+    "name": "Mug fibra de trigo tapa ergonómica (pág. 4)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M20"
+  },
+  {
+    "id": "mug-04-06",
+    "name": "Mug fibra de trigo y vidrio (pág. 4)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M21"
+  },
+  {
+    "id": "mug-05-01",
+    "name": "Chop doble capa",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "P05-01"
+  },
+  {
+    "id": "mug-05-02",
+    "name": "Mugs metálicos para auto",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "P05-02"
+  },
+  {
+    "id": "mug-05-03",
+    "name": "Mug reciclado",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "P05-03"
+  },
+  {
+    "id": "mug-05-04",
+    "name": "Termo metálico",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "P05-04"
+  },
+  {
+    "id": "mug-06-01",
+    "name": "Toma Todo Metálico colores (pág. 6)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M01"
+  },
+  {
+    "id": "mug-06-02",
+    "name": "Toma Todo Plástico Ergo (pág. 6)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M02"
+  },
+  {
+    "id": "mug-07-01",
+    "name": "Toma Todo solido ½ litro (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M03"
+  },
+  {
+    "id": "mug-07-02",
+    "name": "Toma Todo OP (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M04"
+  },
+  {
+    "id": "mug-07-03",
+    "name": "Toma Todo Bombi Toma (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M05"
+  },
+  {
+    "id": "mug-07-04",
+    "name": "Toma Todo PT (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M06"
+  },
+  {
+    "id": "mug-07-05",
+    "name": "Toma Todo Clásico (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M07"
+  },
+  {
+    "id": "mug-07-06",
+    "name": "Toma Todo de PVC (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M08"
+  },
+  {
+    "id": "mug-07-07",
+    "name": "Botellas Agua Personalizada (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M09"
+  },
+  {
+    "id": "mug-07-08",
+    "name": "Toma Todo Sport (pág. 7)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M10"
+  },
+  {
+    "id": "mug-08-01",
+    "name": "Mug, tomatodo o taza (pág. 8)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M11"
+  },
+  {
+    "id": "mug-08-02",
+    "name": "Mug, tomatodo o taza (pág. 8)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M12"
+  },
+  {
+    "id": "mug-08-03",
+    "name": "Toma Todo Metálico Bolt Toma Todo CT Toma Todo ADI (pág. 8)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M13"
+  },
+  {
+    "id": "mug-08-04",
+    "name": "Toma Todo Metálico XS Toma Todo Camiseta Doctor (pág. 8)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M14"
+  },
+  {
+    "id": "mug-08-05",
+    "name": "Mug, tomatodo o taza (pág. 8)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M15"
+  },
+  {
+    "id": "mug-08-06",
+    "name": "Toma Todo PTX Toma Todo HP (pág. 8)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M16"
+  },
+  {
+    "id": "mug-08-07",
+    "name": "Mug, tomatodo o taza (pág. 8)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M17"
+  },
+  {
+    "id": "mug-09-01",
+    "name": "Tomatodo SR (pág. 9)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M18"
+  },
+  {
+    "id": "mug-09-02",
+    "name": "Tomatodo flexible (pág. 9)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M19"
+  },
+  {
+    "id": "mug-09-03",
+    "name": "Tomatodo flexible Polo (pág. 9)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M20"
+  },
+  {
+    "id": "mug-09-04",
+    "name": "Tomatodo acordeón (pág. 9)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M21"
+  },
+  {
+    "id": "mug-09-05",
+    "name": "Tomatodo botella (pág. 9)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M22"
+  },
+  {
+    "id": "mug-09-06",
+    "name": "Tomatodo Free (pág. 9)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M23"
+  },
+  {
+    "id": "mug-09-07",
+    "name": "Tomatodo VC (pág. 9)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M24"
+  },
+  {
+    "id": "mug-10-01",
+    "name": "Taza cerámica con base de corcho y tomatodo apolo (pág. 10)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M26"
+  },
+  {
+    "id": "mug-10-02",
+    "name": "Mug, tomatodo o taza (pág. 10)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M27"
+  },
+  {
+    "id": "mug-10-03",
+    "name": "Toma Todo SD Toma Todo VP (pág. 10)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M28"
+  },
+  {
+    "id": "mug-10-04",
+    "name": "Mug, tomatodo o taza (pág. 10)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M29"
+  },
+  {
+    "id": "mug-10-05",
+    "name": "Toma Todo TY Toma Todo ZX Toma Todo BB (pág. 10)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M30"
+  },
+  {
+    "id": "mug-10-06",
+    "name": "Mug, tomatodo o taza (pág. 10)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M31"
+  },
+  {
+    "id": "mug-10-07",
+    "name": "Mug, tomatodo o taza (pág. 10)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M32"
+  },
+  {
+    "id": "mug-11-01",
+    "name": "Mug, tomatodo o taza (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M33"
+  },
+  {
+    "id": "mug-11-02",
+    "name": "Mug, tomatodo o taza (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M34"
+  },
+  {
+    "id": "mug-11-03",
+    "name": "Toma Todo Pelota Toma Todo PTT Toma Todo GT (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M35"
+  },
+  {
+    "id": "mug-11-04",
+    "name": "Toma Todo QW Toma Todo QWY (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M36"
+  },
+  {
+    "id": "mug-11-05",
+    "name": "Mug, tomatodo o taza (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M37"
+  },
+  {
+    "id": "mug-11-06",
+    "name": "Mug, tomatodo o taza (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M38"
+  },
+  {
+    "id": "mug-11-07",
+    "name": "Mug, tomatodo o taza (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M39"
+  },
+  {
+    "id": "mug-11-08",
+    "name": "Mug, tomatodo o taza (pág. 11)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M40"
+  },
+  {
+    "id": "mug-12-01",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M41"
+  },
+  {
+    "id": "mug-12-02",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M42"
+  },
+  {
+    "id": "mug-12-03",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M43"
+  },
+  {
+    "id": "mug-12-04",
+    "name": "forro",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M44"
+  },
+  {
+    "id": "mug-12-05",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M45"
+  },
+  {
+    "id": "mug-12-06",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M46"
+  },
+  {
+    "id": "mug-12-07",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M47"
+  },
+  {
+    "id": "mug-12-08",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M48"
+  },
+  {
+    "id": "mug-12-09",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M49"
+  },
+  {
+    "id": "mug-13-01",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M50"
+  },
+  {
+    "id": "mug-13-02",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M51"
+  },
+  {
+    "id": "mug-13-03",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M52"
+  },
+  {
+    "id": "mug-13-04",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M53"
+  },
+  {
+    "id": "mug-13-05",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M54"
+  },
+  {
+    "id": "mug-13-06",
+    "name": "Toma Todo de Acero inoxidable Toma Todo Metálico IM Toma Todo",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M55"
+  },
+  {
+    "id": "mug-13-07",
+    "name": "Todo LP",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M56"
+  },
+  {
+    "id": "mug-13-08",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M57"
+  },
+  {
+    "id": "mug-13-09",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M58"
+  },
+  {
+    "id": "mug-14-01",
+    "name": "Toma Todo VS Toma Todo VIP",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M59"
+  },
+  {
+    "id": "mug-14-02",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M60"
+  },
+  {
+    "id": "mug-14-03",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M61"
+  },
+  {
+    "id": "mug-14-04",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M62"
+  },
+  {
+    "id": "mug-14-05",
+    "name": "Toma Todo WY",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M63"
+  },
+  {
+    "id": "mug-14-06",
+    "name": "Taza Clásica Taza Nescafe Taza Conica Alta (pág. 14)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M01"
+  },
+  {
+    "id": "mug-14-07",
+    "name": "Mug, tomatodo o taza (pág. 14)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M02"
+  },
+  {
+    "id": "mug-14-08",
+    "name": "Mug, tomatodo o taza (pág. 14)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M03"
+  },
+  {
+    "id": "mug-15-01",
+    "name": "Mug, tomatodo o taza (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M04"
+  },
+  {
+    "id": "mug-15-02",
+    "name": "Mug, tomatodo o taza (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M05"
+  },
+  {
+    "id": "mug-15-03",
+    "name": "Mug, tomatodo o taza (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M06"
+  },
+  {
+    "id": "mug-15-04",
+    "name": "Taza PET Taza RET Taza Xhant (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M07"
+  },
+  {
+    "id": "mug-15-05",
+    "name": "Mug, tomatodo o taza (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M08"
+  },
+  {
+    "id": "mug-15-06",
+    "name": "Mug, tomatodo o taza (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M09"
+  },
+  {
+    "id": "mug-15-07",
+    "name": "Taza con cucharita Taza ZX Taza MEL (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M10"
+  },
+  {
+    "id": "mug-15-08",
+    "name": "Mug, tomatodo o taza (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M11"
+  },
+  {
+    "id": "mug-15-09",
+    "name": "Mug, tomatodo o taza (pág. 15)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M12"
+  },
+  {
+    "id": "mug-16-01",
+    "name": "Mug, tomatodo o taza (pág. 16)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M13"
+  },
+  {
+    "id": "mug-16-02",
+    "name": "Mug, tomatodo o taza (pág. 16)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M14"
+  },
+  {
+    "id": "mug-16-03",
+    "name": "Taza Tazón Taza IN Taza HY (pág. 16)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M15"
+  },
+  {
+    "id": "mug-16-04",
+    "name": "Mug, tomatodo o taza (pág. 16)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M16"
+  },
+  {
+    "id": "mug-16-05",
+    "name": "Mug, tomatodo o taza (pág. 16)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M17"
+  },
+  {
+    "id": "mug-16-06",
+    "name": "Taza Cónica Pizarra Taza Cerámica Metalizada (pág. 16)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M18"
+  },
+  {
+    "id": "mug-16-07",
+    "name": "Mug, tomatodo o taza (pág. 16)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M19"
+  },
+  {
+    "id": "mug-17-01",
+    "name": "- A (pág. 17)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M20"
+  },
+  {
+    "id": "mug-17-02",
+    "name": "- B (pág. 17)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M20"
+  },
+  {
+    "id": "mug-17-03",
+    "name": "Vaso Lata (pág. 17)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M21"
+  },
+  {
+    "id": "mug-17-04",
+    "name": "Mug Ecológico con silicona (pág. 17)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M22"
+  },
+  {
+    "id": "mug-18-01",
+    "name": "Mug, tomatodo o taza (pág. 18)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M23"
+  },
+  {
+    "id": "mug-18-02",
+    "name": "Mug, tomatodo o taza (pág. 18)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M24"
+  },
+  {
+    "id": "mug-18-03",
+    "name": "Mug, tomatodo o taza",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M25"
+  },
+  {
+    "id": "mug-18-04",
+    "name": "Mug, tomatodo o taza (pág. 18)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M26"
+  },
+  {
+    "id": "mug-18-05",
+    "name": "Mug, tomatodo o taza (pág. 18)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M27"
+  },
+  {
+    "id": "mug-18-06",
+    "name": "Mug, tomatodo o taza (pág. 18)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M28"
+  },
+  {
+    "id": "mug-19-01",
+    "name": "Mug, tomatodo o taza (pág. 19)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M29"
+  },
+  {
+    "id": "mug-19-02",
+    "name": "Mug, tomatodo o taza (pág. 19)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M30"
+  },
+  {
+    "id": "mug-19-03",
+    "name": "Mug, tomatodo o taza (pág. 19)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M31"
+  },
+  {
+    "id": "mug-19-04",
+    "name": "Mug, tomatodo o taza (pág. 19)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M32"
+  },
+  {
+    "id": "mug-19-05",
+    "name": "Mug, tomatodo o taza (pág. 19)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M33"
+  },
+  {
+    "id": "mug-19-06",
+    "name": "Mug, tomatodo o taza (pág. 19)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M34"
+  },
+  {
+    "id": "mug-20-01",
+    "name": "Mug, tomatodo o taza (pág. 20)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M35"
+  },
+  {
+    "id": "mug-20-02",
+    "name": "Mug, tomatodo o taza (pág. 20)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M36"
+  },
+  {
+    "id": "mug-20-03",
+    "name": "Mug, tomatodo o taza (pág. 20)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M37"
+  },
+  {
+    "id": "mug-20-04",
+    "name": "Mug, tomatodo o taza (pág. 20)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M38"
+  },
+  {
+    "id": "mug-20-05",
+    "name": "Mug, tomatodo o taza (pág. 20)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M39"
+  },
+  {
+    "id": "mug-20-06",
+    "name": "Mug, tomatodo o taza (pág. 20)",
+    "category": "Mugs, tomatodos y tazas",
+    "code": "M40"
+  },
+  {
+    "id": "esc-02-01",
+    "name": "tajador y cinta scoch)",
+    "category": "Resaltadores y escritorio",
+    "code": "M01"
+  },
+  {
+    "id": "esc-02-02",
+    "name": "Set de escritorio Dispensador de post-it",
+    "category": "Resaltadores y escritorio",
+    "code": "M02"
+  },
+  {
+    "id": "esc-02-03",
+    "name": "Mouse Pad Microporoso",
+    "category": "Resaltadores y escritorio",
+    "code": "M03"
+  },
+  {
+    "id": "esc-02-04",
+    "name": "Clip porta notas",
+    "category": "Resaltadores y escritorio",
+    "code": "M04"
+  },
+  {
+    "id": "esc-02-05",
+    "name": "Mouse Pad Ergonómico",
+    "category": "Resaltadores y escritorio",
+    "code": "M05"
+  },
+  {
+    "id": "esc-03-01",
+    "name": "Kit de costura",
+    "category": "Resaltadores y escritorio",
+    "code": "M06"
+  },
+  {
+    "id": "esc-03-02",
+    "name": "Almohadilla Inflable",
+    "category": "Resaltadores y escritorio",
+    "code": "M07"
+  },
+  {
+    "id": "esc-03-03",
+    "name": "Clip Imantado",
+    "category": "Resaltadores y escritorio",
+    "code": "M08"
+  },
+  {
+    "id": "esc-03-04",
+    "name": "Porta Clip Ovalado",
+    "category": "Resaltadores y escritorio",
+    "code": "M09"
+  },
+  {
+    "id": "esc-03-05",
+    "name": "Tarjetero para fotocheck",
+    "category": "Resaltadores y escritorio",
+    "code": "M10"
+  },
+  {
+    "id": "esc-03-06",
+    "name": "Clip Porta notas",
+    "category": "Resaltadores y escritorio",
+    "code": "M11"
+  },
+  {
+    "id": "esc-03-07",
+    "name": "cubo Porta Clip cuadrado",
+    "category": "Resaltadores y escritorio",
+    "code": "M12"
+  },
+  {
+    "id": "esc-03-08",
+    "name": "Mini engrapador",
+    "category": "Resaltadores y escritorio",
+    "code": "M13"
+  },
+  {
+    "id": "esc-04-01",
+    "name": "Porta Notas hombrecito",
+    "category": "Resaltadores y escritorio",
+    "code": "M14"
+  },
+  {
+    "id": "esc-04-02",
+    "name": "Set de Crayolas",
+    "category": "Resaltadores y escritorio",
+    "code": "M15"
+  },
+  {
+    "id": "esc-04-03",
+    "name": "Pizarra imantada",
+    "category": "Resaltadores y escritorio",
+    "code": "M16"
+  },
+  {
+    "id": "esc-04-04",
+    "name": "Set de lápices",
+    "category": "Resaltadores y escritorio",
+    "code": "M17"
+  },
+  {
+    "id": "esc-04-05",
+    "name": "Porta Notas con Post-it",
+    "category": "Resaltadores y escritorio",
+    "code": "M18"
+  },
+  {
+    "id": "esc-04-06",
+    "name": "Mouse Pad de caucho",
+    "category": "Resaltadores y escritorio",
+    "code": "M19"
+  },
+  {
+    "id": "esc-04-07",
+    "name": "Libreta de notas",
+    "category": "Resaltadores y escritorio",
+    "code": "M20"
+  },
+  {
+    "id": "esc-04-08",
+    "name": "Radio con Linterna",
+    "category": "Resaltadores y escritorio",
+    "code": "M21"
+  },
+  {
+    "id": "esc-04-09",
+    "name": "Post-it 09",
+    "category": "Resaltadores y escritorio",
+    "code": "M22"
+  },
+  {
+    "id": "esc-05-01",
+    "name": "Pastillero Cuadrado",
+    "category": "Resaltadores y escritorio",
+    "code": "M23"
+  },
+  {
+    "id": "esc-05-02",
+    "name": "Kit de escritorio Eco",
+    "category": "Resaltadores y escritorio",
+    "code": "M24"
+  },
+  {
+    "id": "esc-05-03",
+    "name": "Pastillero Circular",
+    "category": "Resaltadores y escritorio",
+    "code": "M25"
+  },
+  {
+    "id": "esc-05-04",
+    "name": "Porta clip, tarjetero y Limpiador de teclado",
+    "category": "Resaltadores y escritorio",
+    "code": "M26"
+  },
+  {
+    "id": "esc-05-05",
+    "name": "Calculadora Post-it natural",
+    "category": "Resaltadores y escritorio",
+    "code": "M27"
+  },
+  {
+    "id": "esc-05-06",
+    "name": "Silla Porta celular",
+    "category": "Resaltadores y escritorio",
+    "code": "M28"
+  },
+  {
+    "id": "esc-05-07",
+    "name": "Abre cartas",
+    "category": "Resaltadores y escritorio",
+    "code": "M29"
+  },
+  {
+    "id": "esc-05-08",
+    "name": "Kit de Crayolas",
+    "category": "Resaltadores y escritorio",
+    "code": "M30"
+  },
+  {
+    "id": "esc-05-09",
+    "name": "Tubo de Crayolas",
+    "category": "Resaltadores y escritorio",
+    "code": "M31"
+  },
+  {
+    "id": "esc-06-01",
+    "name": "Cepillo limpia PC (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M32"
+  },
+  {
+    "id": "esc-06-02",
+    "name": "Porta Notas con marcador (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M33"
+  },
+  {
+    "id": "esc-06-03",
+    "name": "Porta Celular (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M34"
+  },
+  {
+    "id": "esc-06-04",
+    "name": "Post-it Calculadora (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M35"
+  },
+  {
+    "id": "esc-06-05",
+    "name": "Porta Tarjeta Calculadora (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M36"
+  },
+  {
+    "id": "esc-06-06",
+    "name": "Porta Post-it /lapicero (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M37"
+  },
+  {
+    "id": "esc-06-07",
+    "name": "Block con lapicero (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M38"
+  },
+  {
+    "id": "esc-06-08",
+    "name": "01 Pizarra Magnética (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M39"
+  },
+  {
+    "id": "esc-06-09",
+    "name": "Set de lápices con tajador (pág. 6)",
+    "category": "Resaltadores y escritorio",
+    "code": "M40"
+  },
+  {
+    "id": "esc-07-01",
+    "name": "Cepillo limpia PC (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M32"
+  },
+  {
+    "id": "esc-07-02",
+    "name": "Porta Notas con marcador (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M33"
+  },
+  {
+    "id": "esc-07-03",
+    "name": "Porta Celular (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M34"
+  },
+  {
+    "id": "esc-07-04",
+    "name": "Set de lápices con tajador (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M35"
+  },
+  {
+    "id": "esc-07-05",
+    "name": "Porta Tarjeta Calculadora (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M36"
+  },
+  {
+    "id": "esc-07-06",
+    "name": "01 Pizarra Magnética (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M37"
+  },
+  {
+    "id": "esc-07-07",
+    "name": "Block de notas (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M38"
+  },
+  {
+    "id": "esc-07-08",
+    "name": "Mini Post-it (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M39"
+  },
+  {
+    "id": "esc-07-09",
+    "name": "Post-it Calculadora (pág. 7)",
+    "category": "Resaltadores y escritorio",
+    "code": "M40"
+  },
+  {
+    "id": "esc-08-01",
+    "name": "Libreta y colores",
+    "category": "Resaltadores y escritorio",
+    "code": "M41"
+  },
+  {
+    "id": "esc-08-02",
+    "name": "Libreta para colorear",
+    "category": "Resaltadores y escritorio",
+    "code": "M42"
+  },
+  {
+    "id": "esc-08-03",
+    "name": "Porta Celular",
+    "category": "Resaltadores y escritorio",
+    "code": "M43"
+  },
+  {
+    "id": "esc-08-04",
+    "name": "Ventilador para laptop",
+    "category": "Resaltadores y escritorio",
+    "code": "M44"
+  },
+  {
+    "id": "esc-08-05",
+    "name": "Lampara para laptop",
+    "category": "Resaltadores y escritorio",
+    "code": "M45"
+  },
+  {
+    "id": "esc-08-06",
+    "name": "Mini ventilador USB",
+    "category": "Resaltadores y escritorio",
+    "code": "M46"
+  },
+  {
+    "id": "esc-08-07",
+    "name": "Porta Lap. con Reloj PN",
+    "category": "Resaltadores y escritorio",
+    "code": "M47"
+  },
+  {
+    "id": "esc-08-08",
+    "name": "Porta Lap. con Reloj TR.",
+    "category": "Resaltadores y escritorio",
+    "code": "M48"
+  },
+  {
+    "id": "esc-08-09",
+    "name": "Porta Lap. de Biocuero",
+    "category": "Resaltadores y escritorio",
+    "code": "M49"
+  },
+  {
+    "id": "esc-09-01",
+    "name": "Set de Post-it Cristal",
+    "category": "Resaltadores y escritorio",
+    "code": "M50"
+  },
+  {
+    "id": "esc-09-02",
+    "name": "Block notas bambú",
+    "category": "Resaltadores y escritorio",
+    "code": "M51"
+  },
+  {
+    "id": "esc-09-03",
+    "name": "Cinta Métrica",
+    "category": "Resaltadores y escritorio",
+    "code": "M52"
+  },
+  {
+    "id": "esc-09-04",
+    "name": "Porta Notas Con Post-it y ligas",
+    "category": "Resaltadores y escritorio",
+    "code": "M53"
+  },
+  {
+    "id": "esc-09-05",
+    "name": "Clip porta notas ovalado",
+    "category": "Resaltadores y escritorio",
+    "code": "M54"
+  },
+  {
+    "id": "esc-09-06",
+    "name": "Porta Diapositivas",
+    "category": "Resaltadores y escritorio",
+    "code": "M55"
+  },
+  {
+    "id": "esc-09-07",
+    "name": "Cuaderno A5 tapa dura y lap.",
+    "category": "Resaltadores y escritorio",
+    "code": "M56"
+  },
+  {
+    "id": "esc-09-08",
+    "name": "Cuaderno A5 tapa dura y lap.",
+    "category": "Resaltadores y escritorio",
+    "code": "M57"
+  },
+  {
+    "id": "esc-09-09",
+    "name": "Set de post-it",
+    "category": "Resaltadores y escritorio",
+    "code": "M58"
+  },
+  {
+    "id": "esc-10-01",
+    "name": "Kit ecológico",
+    "category": "Resaltadores y escritorio",
+    "code": "M59"
+  },
+  {
+    "id": "esc-10-02",
+    "name": "Libreta con tacos de notas adhesivas y lapicero",
+    "category": "Resaltadores y escritorio",
+    "code": "M60"
+  },
+  {
+    "id": "esc-10-03",
+    "name": "Porta notas y post-it cartón",
+    "category": "Resaltadores y escritorio",
+    "code": "M61"
+  },
+  {
+    "id": "esc-10-04",
+    "name": "Libreta con post-it colores",
+    "category": "Resaltadores y escritorio",
+    "code": "M62"
+  },
+  {
+    "id": "esc-10-05",
+    "name": "Libreta con lapicero",
+    "category": "Resaltadores y escritorio",
+    "code": "M63"
+  },
+  {
+    "id": "esc-10-06",
+    "name": "Porta post-it colores",
+    "category": "Resaltadores y escritorio",
+    "code": "M64"
+  },
+  {
+    "id": "esc-10-07",
+    "name": "Set de escritorio grande",
+    "category": "Resaltadores y escritorio",
+    "code": "M65"
+  },
+  {
+    "id": "esc-10-08",
+    "name": "Set de escritorio chico",
+    "category": "Resaltadores y escritorio",
+    "code": "M66"
+  },
+  {
+    "id": "esc-10-09",
+    "name": "Porta clip rodillo",
+    "category": "Resaltadores y escritorio",
+    "code": "M67"
+  },
+  {
+    "id": "esc-11-01",
+    "name": "Post- it con engrapador",
+    "category": "Resaltadores y escritorio",
+    "code": "M68"
+  },
+  {
+    "id": "esc-11-02",
+    "name": "Soporte para IPAD",
+    "category": "Resaltadores y escritorio",
+    "code": "M69"
+  },
+  {
+    "id": "esc-11-03",
+    "name": "Regla con Reloj Ovalada",
+    "category": "Resaltadores y escritorio",
+    "code": "M70"
+  },
+  {
+    "id": "esc-11-04",
+    "name": "Porta Tablet de Bio cuero",
+    "category": "Resaltadores y escritorio",
+    "code": "M71"
+  },
+  {
+    "id": "esc-11-05",
+    "name": "Disp. De bolsas",
+    "category": "Resaltadores y escritorio",
+    "code": "M72"
+  },
+  {
+    "id": "esc-11-06",
+    "name": "Porta lap. y Celular Cuerina",
+    "category": "Resaltadores y escritorio",
+    "code": "M73"
+  },
+  {
+    "id": "esc-11-07",
+    "name": "Dispensador de clip",
+    "category": "Resaltadores y escritorio",
+    "code": "M74"
+  },
+  {
+    "id": "esc-12-01",
+    "name": "Mouse Pad con gel",
+    "category": "Resaltadores y escritorio",
+    "code": "M75"
+  },
+  {
+    "id": "esc-12-02",
+    "name": "Mouse pad Porta retrato",
+    "category": "Resaltadores y escritorio",
+    "code": "M76"
+  },
+  {
+    "id": "esc-12-03",
+    "name": "Mouse Pad de silicona",
+    "category": "Resaltadores y escritorio",
+    "code": "M77"
+  },
+  {
+    "id": "esc-12-04",
+    "name": "Porta celular punta touch",
+    "category": "Resaltadores y escritorio",
+    "code": "M78"
+  },
+  {
+    "id": "esc-12-05",
+    "name": "Porta Celular",
+    "category": "Resaltadores y escritorio",
+    "code": "M79"
+  },
+  {
+    "id": "esc-12-06",
+    "name": "Porta Clip Rodillo",
+    "category": "Resaltadores y escritorio",
+    "code": "M81"
+  },
+  {
+    "id": "esc-12-07",
+    "name": "Libreta con lapicero",
+    "category": "Resaltadores y escritorio",
+    "code": "M80"
+  },
+  {
+    "id": "esc-12-08",
+    "name": "Kit ecológico",
+    "category": "Resaltadores y escritorio",
+    "code": "M82"
+  },
+  {
+    "id": "esc-13-01",
+    "name": "Libreta con lapicero (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M83"
+  },
+  {
+    "id": "esc-13-02",
+    "name": "Libreta ecológica y lapicero (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M84"
+  },
+  {
+    "id": "esc-13-03",
+    "name": "Libreta ecológica franja y lap. (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M85"
+  },
+  {
+    "id": "esc-13-04",
+    "name": "Libreta de corcho (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M86"
+  },
+  {
+    "id": "esc-13-05",
+    "name": "Bloc eco con lap. (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M87"
+  },
+  {
+    "id": "esc-13-06",
+    "name": "Cuaderno de papel a rayas (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M88"
+  },
+  {
+    "id": "esc-13-07",
+    "name": "Libreta eco anillado (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M89"
+  },
+  {
+    "id": "esc-13-08",
+    "name": "Libreta con lapicero (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M90"
+  },
+  {
+    "id": "esc-13-09",
+    "name": "Libreta A5 de tela (pág. 13)",
+    "category": "Resaltadores y escritorio",
+    "code": "M91"
+  },
+  {
+    "id": "esc-14-01",
+    "name": "Mouse Pad Cuerina (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M83"
+  },
+  {
+    "id": "esc-14-02",
+    "name": "Regla Calculadora (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M84"
+  },
+  {
+    "id": "esc-14-03",
+    "name": "Limpiador de teclado y pantalla con lapicero touch (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M85"
+  },
+  {
+    "id": "esc-14-04",
+    "name": "Libreta portacelular con lapicero (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M86"
+  },
+  {
+    "id": "esc-14-05",
+    "name": "Mini Block de papel con lapicero (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M87"
+  },
+  {
+    "id": "esc-14-06",
+    "name": "Libreta A6 (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M88"
+  },
+  {
+    "id": "esc-14-07",
+    "name": "Cuaderno de cuero A5 (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M89"
+  },
+  {
+    "id": "esc-14-08",
+    "name": "Libreta con lapicero (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M90"
+  },
+  {
+    "id": "esc-14-09",
+    "name": "Libreta A5 de tela (pág. 14)",
+    "category": "Resaltadores y escritorio",
+    "code": "M91"
+  },
+  {
+    "id": "esc-15-01",
+    "name": "Lib. Con regla, posit y lapicero",
+    "category": "Resaltadores y escritorio",
+    "code": "M92"
+  },
+  {
+    "id": "esc-15-02",
+    "name": "Libreta Biocuero A5",
+    "category": "Resaltadores y escritorio",
+    "code": "M93"
+  },
+  {
+    "id": "esc-15-03",
+    "name": "Libreta bambú con lapicero",
+    "category": "Resaltadores y escritorio",
+    "code": "M94"
+  },
+  {
+    "id": "esc-15-04",
+    "name": "Libreta Eco Post it",
+    "category": "Resaltadores y escritorio",
+    "code": "M95"
+  },
+  {
+    "id": "esc-15-05",
+    "name": "Set de resaltadores",
+    "category": "Resaltadores y escritorio",
+    "code": "M96"
+  },
+  {
+    "id": "esc-15-06",
+    "name": "Kit de calzado",
+    "category": "Resaltadores y escritorio",
+    "code": "M97"
+  },
+  {
+    "id": "esc-15-07",
+    "name": "Set Viajero Tecnologico",
+    "category": "Resaltadores y escritorio",
+    "code": "M98"
+  },
+  {
+    "id": "esc-15-08",
+    "name": "Libreta PU texturizado",
+    "category": "Resaltadores y escritorio",
+    "code": "M99"
+  },
+  {
+    "id": "esc-15-09",
+    "name": "Memo clip Doctora",
+    "category": "Resaltadores y escritorio",
+    "code": "M100"
+  },
+  {
+    "id": "esc-16-01",
+    "name": "Porta Clip Casa",
+    "category": "Resaltadores y escritorio",
+    "code": "M101"
+  },
+  {
+    "id": "esc-16-02",
+    "name": "lapicero ecológico",
+    "category": "Resaltadores y escritorio",
+    "code": "M102"
+  },
+  {
+    "id": "esc-16-03",
+    "name": "Porta lapicero Acrílico",
+    "category": "Resaltadores y escritorio",
+    "code": "M103"
+  },
+  {
+    "id": "esc-16-04",
+    "name": "Memo clip casco",
+    "category": "Resaltadores y escritorio",
+    "code": "M104"
+  },
+  {
+    "id": "esc-16-05",
+    "name": "Regla de PVC",
+    "category": "Resaltadores y escritorio",
+    "code": "M105"
+  },
+  {
+    "id": "esc-16-06",
+    "name": "Mouse Pad Agenda calendario",
+    "category": "Resaltadores y escritorio",
+    "code": "M106"
+  },
+  {
+    "id": "esc-16-07",
+    "name": "Set de Escritorio Corazón",
+    "category": "Resaltadores y escritorio",
+    "code": "M107"
+  },
+  {
+    "id": "esc-16-08",
+    "name": "Separador de libro",
+    "category": "Resaltadores y escritorio",
+    "code": "M108"
+  },
+  {
+    "id": "esc-16-09",
+    "name": "Set de Escritorio Giratorio",
+    "category": "Resaltadores y escritorio",
+    "code": "M109"
+  },
+  {
+    "id": "esc-17-01",
+    "name": "Pizarra Magnética",
+    "category": "Resaltadores y escritorio",
+    "code": "M110"
+  },
+  {
+    "id": "esc-17-02",
+    "name": "Toallitas Tissue",
+    "category": "Resaltadores y escritorio",
+    "code": "M111"
+  },
+  {
+    "id": "esc-17-03",
+    "name": "Post it calculadora negro",
+    "category": "Resaltadores y escritorio",
+    "code": "M112"
+  },
+  {
+    "id": "esc-17-04",
+    "name": "Porta Celular con entrada USB HUB",
+    "category": "Resaltadores y escritorio",
+    "code": "M113"
+  },
+  {
+    "id": "esc-17-05",
+    "name": "Mouse Pad con calculadora",
+    "category": "Resaltadores y escritorio",
+    "code": "M114"
+  },
+  {
+    "id": "esc-17-06",
+    "name": "Taco Casa",
+    "category": "Resaltadores y escritorio",
+    "code": "M115"
+  },
+  {
+    "id": "esc-17-07",
+    "name": "Tajador/Borrador",
+    "category": "Resaltadores y escritorio",
+    "code": "M116"
+  },
+  {
+    "id": "esc-17-08",
+    "name": "Engrapador Hueso",
+    "category": "Resaltadores y escritorio",
+    "code": "M117"
+  },
+  {
+    "id": "esc-17-09",
+    "name": "Mini Lap. Con touch",
+    "category": "Resaltadores y escritorio",
+    "code": "M118"
+  },
+  {
+    "id": "esc-18-01",
+    "name": "Porta Notas con espejo, lapicero y post-it",
+    "category": "Resaltadores y escritorio",
+    "code": "M119"
+  },
+  {
+    "id": "esc-18-02",
+    "name": "Alcancia tipo lego",
+    "category": "Resaltadores y escritorio",
+    "code": "M120"
+  },
+  {
+    "id": "esc-18-03",
+    "name": "Identificador de maleta",
+    "category": "Resaltadores y escritorio",
+    "code": "M121"
+  },
+  {
+    "id": "esc-18-04",
+    "name": "Chanchitos alcancía",
+    "category": "Resaltadores y escritorio",
+    "code": "M122"
+  },
+  {
+    "id": "esc-18-05",
+    "name": "Porta Clip, lapicero con post-it",
+    "category": "Resaltadores y escritorio",
+    "code": "M123"
+  },
+  {
+    "id": "esc-18-06",
+    "name": "Memo Clip 01",
+    "category": "Resaltadores y escritorio",
+    "code": "M124"
+  },
+  {
+    "id": "esc-18-07",
+    "name": "Pad de silicona con lap.",
+    "category": "Resaltadores y escritorio",
+    "code": "M125"
+  },
+  {
+    "id": "esc-18-08",
+    "name": "Colgador de llaves",
+    "category": "Resaltadores y escritorio",
+    "code": "M126"
+  },
+  {
+    "id": "esc-18-09",
+    "name": "Porta Celular con audífonos",
+    "category": "Resaltadores y escritorio",
+    "code": "M127"
+  },
+  {
+    "id": "esc-18-10",
+    "name": "Protector para celular",
+    "category": "Resaltadores y escritorio",
+    "code": "M128"
+  },
+  {
+    "id": "esc-18-11",
+    "name": "Dispensador de clip",
+    "category": "Resaltadores y escritorio",
+    "code": "M129"
+  },
+  {
+    "id": "esc-19-01",
+    "name": "Libreta ecologica pack",
+    "category": "Resaltadores y escritorio",
+    "code": "M130"
+  },
+  {
+    "id": "esc-19-02",
+    "name": "Porta Cubo lapicero y tarjeta",
+    "category": "Resaltadores y escritorio",
+    "code": "M131"
+  },
+  {
+    "id": "esc-19-03",
+    "name": "Clip giratorio",
+    "category": "Resaltadores y escritorio",
+    "code": "M132"
+  },
+  {
+    "id": "esc-19-04",
+    "name": "Libreta de corcho",
+    "category": "Resaltadores y escritorio",
+    "code": "M133"
+  },
+  {
+    "id": "esc-19-05",
+    "name": "Post it mensaje",
+    "category": "Resaltadores y escritorio",
+    "code": "M134"
+  },
+  {
+    "id": "esc-19-07",
+    "name": "Porta notas",
+    "category": "Resaltadores y escritorio",
+    "code": "M136"
+  },
+  {
+    "id": "esc-19-08",
+    "name": "Cubo Ecologico",
+    "category": "Resaltadores y escritorio",
+    "code": "M137"
+  },
+  {
+    "id": "esc-19-09",
+    "name": "Porta notas Bambú",
+    "category": "Resaltadores y escritorio",
+    "code": "M138"
+  },
+  {
+    "id": "esc-19-10",
+    "name": "Porta notas manito",
+    "category": "Resaltadores y escritorio",
+    "code": "M139"
+  },
+  {
+    "id": "esc-19-11",
+    "name": "Porta notas triangular",
+    "category": "Resaltadores y escritorio",
+    "code": "M140"
+  },
+  {
+    "id": "esc-19-12",
+    "name": "Clip imantado",
+    "category": "Resaltadores y escritorio",
+    "code": "M141"
+  },
+  {
+    "id": "esc-20-01",
+    "name": "Tarjetero de Silicona",
+    "category": "Resaltadores y escritorio",
+    "code": "M142"
+  },
+  {
+    "id": "esc-20-02",
+    "name": "T. de Silicona/ Soporte de celular",
+    "category": "Resaltadores y escritorio",
+    "code": "M143"
+  },
+  {
+    "id": "esc-20-03",
+    "name": "POP SOCKET",
+    "category": "Resaltadores y escritorio",
+    "code": "M144"
+  },
+  {
+    "id": "esc-20-04",
+    "name": "POP SOCKET PARA AUTO",
+    "category": "Resaltadores y escritorio",
+    "code": "M145"
+  },
+  {
+    "id": "esc-20-05",
+    "name": "POP SOCKET MAGNETICO",
+    "category": "Resaltadores y escritorio",
+    "code": "M146"
+  },
+  {
+    "id": "esc-21-01",
+    "name": "Resaltador estrella",
+    "category": "Resaltadores y escritorio",
+    "code": "M147"
+  },
+  {
+    "id": "esc-21-02",
+    "name": "Resaltador Circulo",
+    "category": "Resaltadores y escritorio",
+    "code": "M148"
+  },
+  {
+    "id": "esc-21-03",
+    "name": "Resaltador Muñequito",
+    "category": "Resaltadores y escritorio",
+    "code": "M149"
+  },
+  {
+    "id": "esc-21-04",
+    "name": "R. Muñeco con limpiador",
+    "category": "Resaltadores y escritorio",
+    "code": "M150"
+  },
+  {
+    "id": "esc-21-05",
+    "name": "Juego de resaltadores",
+    "category": "Resaltadores y escritorio",
+    "code": "M151"
+  },
+  {
+    "id": "esc-21-06",
+    "name": "Resaltador Numero 1",
+    "category": "Resaltadores y escritorio",
+    "code": "M152"
+  },
+  {
+    "id": "esc-21-07",
+    "name": "Resaltador Gotero",
+    "category": "Resaltadores y escritorio",
+    "code": "M153"
+  },
+  {
+    "id": "esc-21-08",
+    "name": "Resaltador Manito",
+    "category": "Resaltadores y escritorio",
+    "code": "M154"
+  },
+  {
+    "id": "esc-21-09",
+    "name": "Trio Resaltadores",
+    "category": "Resaltadores y escritorio",
+    "code": "M155"
+  },
+  {
+    "id": "esc-22-01",
+    "name": "Set de 3 resaltadores",
+    "category": "Resaltadores y escritorio",
+    "code": "M156"
+  },
+  {
+    "id": "esc-22-02",
+    "name": "Kit de resaltadores",
+    "category": "Resaltadores y escritorio",
+    "code": "M157"
+  },
+  {
+    "id": "esc-22-03",
+    "name": "Res. Touch",
+    "category": "Resaltadores y escritorio",
+    "code": "M158"
+  },
+  {
+    "id": "esc-22-04",
+    "name": "Flor Resaltador",
+    "category": "Resaltadores y escritorio",
+    "code": "M159"
+  },
+  {
+    "id": "esc-22-05",
+    "name": "Resaltador chisguete",
+    "category": "Resaltadores y escritorio",
+    "code": "M160"
+  },
+  {
+    "id": "esc-22-06",
+    "name": "Res. Con lapicero",
+    "category": "Resaltadores y escritorio",
+    "code": "M161"
+  },
+  {
+    "id": "esc-22-07",
+    "name": "Resaltadores maletita",
+    "category": "Resaltadores y escritorio",
+    "code": "M162"
+  },
+  {
+    "id": "esc-22-08",
+    "name": "Bote de resaltadores",
+    "category": "Resaltadores y escritorio",
+    "code": "M163"
+  },
+  {
+    "id": "esc-22-09",
+    "name": "Res. jeringa",
+    "category": "Resaltadores y escritorio",
+    "code": "M164"
+  },
+  {
+    "id": "esc-23-01",
+    "name": "Lap. Resaltador",
+    "category": "Resaltadores y escritorio",
+    "code": "M165"
+  },
+  {
+    "id": "esc-23-02",
+    "name": "Resaltador Triangulo",
+    "category": "Resaltadores y escritorio",
+    "code": "M166"
+  },
+  {
+    "id": "esc-23-03",
+    "name": "Resaltador Corazón",
+    "category": "Resaltadores y escritorio",
+    "code": "M167"
+  },
+  {
+    "id": "esc-23-04",
+    "name": "Resaltador Spiner",
+    "category": "Resaltadores y escritorio",
+    "code": "M168"
+  },
+  {
+    "id": "esc-23-05",
+    "name": "Resaltador Piramide",
+    "category": "Resaltadores y escritorio",
+    "code": "M169"
+  },
+  {
+    "id": "esc-23-06",
+    "name": "Resaltador Mancha",
+    "category": "Resaltadores y escritorio",
+    "code": "M170"
+  },
+  {
+    "id": "esc-23-07",
+    "name": "Resaltador lapicero",
+    "category": "Resaltadores y escritorio",
+    "code": "M171"
+  },
+  {
+    "id": "esc-23-08",
+    "name": "Res. Post it y clip",
+    "category": "Resaltadores y escritorio",
+    "code": "M172"
+  },
+  {
+    "id": "esc-23-09",
+    "name": "Resaltador Hexagonal",
+    "category": "Resaltadores y escritorio",
+    "code": "M173"
+  },
+  {
+    "id": "esc-24-01",
+    "name": "Resaltador 4 en 1 Resaltador",
+    "category": "Resaltadores y escritorio",
+    "code": "M174"
+  },
+  {
+    "id": "esc-24-02",
+    "name": "Bolita 3 en 1",
+    "category": "Resaltadores y escritorio",
+    "code": "M175"
+  },
+  {
+    "id": "esc-24-03",
+    "name": "Set de bolita con post it",
+    "category": "Resaltadores y escritorio",
+    "code": "M176"
+  },
+  {
+    "id": "esc-24-04",
+    "name": "Resaltador Corazón",
+    "category": "Resaltadores y escritorio",
+    "code": "M177"
+  },
+  {
+    "id": "esc-24-05",
+    "name": "Resaltador 4 en 1",
+    "category": "Resaltadores y escritorio",
+    "code": "M178"
+  },
+  {
+    "id": "esc-24-06",
+    "name": "Resaltador Gota",
+    "category": "Resaltadores y escritorio",
+    "code": "M179"
+  },
+  {
+    "id": "esc-24-07",
+    "name": "Resaltador 2 en 1",
+    "category": "Resaltadores y escritorio",
+    "code": "M180"
+  },
+  {
+    "id": "esc-24-08",
+    "name": "Resaltador Spiner A",
+    "category": "Resaltadores y escritorio",
+    "code": "M181"
+  },
+  {
+    "id": "esc-24-09",
+    "name": "Resaltador Pie",
+    "category": "Resaltadores y escritorio",
+    "code": "M182"
+  },
+  {
+    "id": "esc-25-01",
+    "name": "Resaltador foco Res. Pie",
+    "category": "Resaltadores y escritorio",
+    "code": "M183"
+  },
+  {
+    "id": "eco-02-01",
+    "name": "Libreta ecológica con notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "01"
+  },
+  {
+    "id": "eco-02-02",
+    "name": "Libreta ecológica con notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "02"
+  },
+  {
+    "id": "eco-02-03",
+    "name": "Cuaderno con notas adhesivas, regla y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "03"
+  },
+  {
+    "id": "eco-02-04",
+    "name": "Mini libreta ecológica",
+    "category": "Libretas y cuadernos",
+    "code": "04"
+  },
+  {
+    "id": "eco-02-05",
+    "name": "Cuaderno con lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "05"
+  },
+  {
+    "id": "eco-02-06",
+    "name": "Libreta pequeña con notas adhesivas",
+    "category": "Libretas y cuadernos",
+    "code": "06"
+  },
+  {
+    "id": "eco-02-07",
+    "name": "Cuaderno imantado con notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "07"
+  },
+  {
+    "id": "eco-02-08",
+    "name": "Cuaderno ecológico",
+    "category": "Libretas y cuadernos",
+    "code": "08"
+  },
+  {
+    "id": "eco-02-09",
+    "name": "Cuaderno ecológico de colores",
+    "category": "Libretas y cuadernos",
+    "code": "09"
+  },
+  {
+    "id": "eco-03-01",
+    "name": "Libreta ecológica",
+    "category": "Libretas y cuadernos",
+    "code": "10"
+  },
+  {
+    "id": "eco-03-02",
+    "name": "Libreta de corcho",
+    "category": "Libretas y cuadernos",
+    "code": "11"
+  },
+  {
+    "id": "eco-03-03",
+    "name": "Libreta con taco, notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "12"
+  },
+  {
+    "id": "eco-03-04",
+    "name": "Libreta pequeña con lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "13"
+  },
+  {
+    "id": "eco-03-05",
+    "name": "Cuaderno de colores con lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "14"
+  },
+  {
+    "id": "eco-03-06",
+    "name": "Cuaderno con lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "15"
+  },
+  {
+    "id": "eco-03-07",
+    "name": "Cuaderno con lapicero, resaltador y regla",
+    "category": "Libretas y cuadernos",
+    "code": "16"
+  },
+  {
+    "id": "eco-04-01",
+    "name": "Libreta pequeña con taco, notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "17"
+  },
+  {
+    "id": "eco-04-02",
+    "name": "Libreta pequeña con lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "18"
+  },
+  {
+    "id": "eco-04-03",
+    "name": "Cuaderno ecológico con liga",
+    "category": "Libretas y cuadernos",
+    "code": "19"
+  },
+  {
+    "id": "eco-04-04",
+    "name": "Bloc con taco, notas adhesivas, lapicero y tarjetero",
+    "category": "Libretas y cuadernos",
+    "code": "20"
+  },
+  {
+    "id": "eco-04-05",
+    "name": "Bloc de bambú con notas adhesivas",
+    "category": "Libretas y cuadernos",
+    "code": "21"
+  },
+  {
+    "id": "eco-04-06",
+    "name": "Cuaderno ecológico con liga",
+    "category": "Libretas y cuadernos",
+    "code": "22"
+  },
+  {
+    "id": "eco-04-07",
+    "name": "Libreta de bambú",
+    "category": "Libretas y cuadernos",
+    "code": "23"
+  },
+  {
+    "id": "eco-04-08",
+    "name": "Cuaderno ecológico",
+    "category": "Libretas y cuadernos",
+    "code": "24"
+  },
+  {
+    "id": "eco-04-09",
+    "name": "Libreta de corcho",
+    "category": "Libretas y cuadernos",
+    "code": "25"
+  },
+  {
+    "id": "eco-05-01",
+    "name": "Cuaderno imantado de corcho",
+    "category": "Libretas y cuadernos",
+    "code": "26"
+  },
+  {
+    "id": "eco-05-02",
+    "name": "Libreta ecológica",
+    "category": "Libretas y cuadernos",
+    "code": "27"
+  },
+  {
+    "id": "eco-05-03",
+    "name": "Notebook de corcho",
+    "category": "Libretas y cuadernos",
+    "code": "24"
+  },
+  {
+    "id": "eco-05-04",
+    "name": "Libreta con notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "25"
+  },
+  {
+    "id": "eco-05-05",
+    "name": "Libreta con notas adhesivas",
+    "category": "Libretas y cuadernos",
+    "code": "26"
+  },
+  {
+    "id": "eco-05-06",
+    "name": "Cuaderno con notas adhesivas",
+    "category": "Libretas y cuadernos",
+    "code": "27"
+  },
+  {
+    "id": "eco-05-07",
+    "name": "Libreta con notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "28"
+  },
+  {
+    "id": "eco-05-08",
+    "name": "Libreta de cubierta gruesa con notas adhesivas y lapicero",
+    "category": "Libretas y cuadernos",
+    "code": "32"
+  },
+  {
+    "id": "eco-06-01",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M01"
+  },
+  {
+    "id": "eco-06-02",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M02"
+  },
+  {
+    "id": "eco-06-03",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M03"
+  },
+  {
+    "id": "eco-06-04",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M04"
+  },
+  {
+    "id": "eco-06-05",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M05"
+  },
+  {
+    "id": "eco-06-06",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M06"
+  },
+  {
+    "id": "eco-06-07",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M07"
+  },
+  {
+    "id": "eco-06-08",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M08"
+  },
+  {
+    "id": "eco-06-09",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M09"
+  },
+  {
+    "id": "eco-06-10",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M10"
+  },
+  {
+    "id": "eco-06-11",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M11"
+  },
+  {
+    "id": "eco-06-12",
+    "name": "Set de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M12"
+  },
+  {
+    "id": "eco-07-01",
+    "name": "Portarretrato ecológico",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M13"
+  },
+  {
+    "id": "eco-07-02",
+    "name": "Libreta pequeña de corcho",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M14"
+  },
+  {
+    "id": "eco-07-03",
+    "name": "Bloc de notas con calculadora",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M15"
+  },
+  {
+    "id": "eco-07-04",
+    "name": "Cubo de notas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M16"
+  },
+  {
+    "id": "eco-07-05",
+    "name": "Taco giratorio",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M17"
+  },
+  {
+    "id": "eco-07-06",
+    "name": "Taco ecológico",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M18"
+  },
+  {
+    "id": "eco-07-07",
+    "name": "Libreta pequeña con notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M19"
+  },
+  {
+    "id": "eco-07-08",
+    "name": "Mini notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M20"
+  },
+  {
+    "id": "eco-07-09",
+    "name": "Set anillado de notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M21"
+  },
+  {
+    "id": "eco-07-10",
+    "name": "Colores con notas adhesivas y lapicero",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M22"
+  },
+  {
+    "id": "eco-08-01",
+    "name": "Notas adhesivas con taco",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M23"
+  },
+  {
+    "id": "eco-08-02",
+    "name": "Notas adhesivas con forma de flor",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M24"
+  },
+  {
+    "id": "eco-08-03",
+    "name": "Portanotas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M25"
+  },
+  {
+    "id": "eco-08-04",
+    "name": "Kit portalapicero con foto y notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M26"
+  },
+  {
+    "id": "eco-08-05",
+    "name": "Cubo ecológico",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M27"
+  },
+  {
+    "id": "eco-08-06",
+    "name": "Taco ecológico con notas adhesivas",
+    "category": "Notas adhesivas y escritorio",
+    "code": "M28"
+  },
+  {
+    "id": "eco-09-01",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M01"
+  },
+  {
+    "id": "eco-09-02",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M02"
+  },
+  {
+    "id": "eco-09-03",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M03"
+  },
+  {
+    "id": "eco-09-04",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M04"
+  },
+  {
+    "id": "eco-09-05",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M05"
+  },
+  {
+    "id": "eco-09-06",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M06"
+  },
+  {
+    "id": "eco-09-07",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M07"
+  },
+  {
+    "id": "eco-09-08",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M08"
+  },
+  {
+    "id": "eco-09-09",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M09"
+  },
+  {
+    "id": "eco-10-01",
+    "name": "Lapicero de bambú",
+    "category": "Escritura y colores",
+    "code": "M11"
+  },
+  {
+    "id": "eco-10-02",
+    "name": "Lapicero de bambú",
+    "category": "Escritura y colores",
+    "code": "M12"
+  },
+  {
+    "id": "eco-10-03",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M13"
+  },
+  {
+    "id": "eco-10-04",
+    "name": "Lapicero de bambú táctil con soporte para celular",
+    "category": "Escritura y colores",
+    "code": "M14"
+  },
+  {
+    "id": "eco-10-05",
+    "name": "Lapicero de fibra de trigo",
+    "category": "Escritura y colores",
+    "code": "M15"
+  },
+  {
+    "id": "eco-10-06",
+    "name": "Colores",
+    "category": "Escritura y colores",
+    "code": "M16"
+  },
+  {
+    "id": "eco-10-07",
+    "name": "Lapicero",
+    "category": "Escritura y colores",
+    "code": "M17"
+  },
+  {
+    "id": "eco-10-08",
+    "name": "Lapicero grueso",
+    "category": "Escritura y colores",
+    "code": "M18"
+  },
+  {
+    "id": "eco-10-09",
+    "name": "Lapicero grueso",
+    "category": "Escritura y colores",
+    "code": "M19"
+  },
+  {
+    "id": "eco-11-01",
+    "name": "Lapicero de fibra de trigo",
+    "category": "Escritura y colores",
+    "code": "M20"
+  },
+  {
+    "id": "eco-11-02",
+    "name": "Portalapicero ecológico",
+    "category": "Escritura y colores",
+    "code": "M21"
+  },
+  {
+    "id": "eco-11-03",
+    "name": "Lápiz de semilla",
+    "category": "Escritura y colores",
+    "code": "M22"
+  },
+  {
+    "id": "eco-11-04",
+    "name": "Lapicero de corcho",
+    "category": "Escritura y colores",
+    "code": "M23"
+  },
+  {
+    "id": "eco-11-05",
+    "name": "Lapicero de corcho",
+    "category": "Escritura y colores",
+    "code": "M24"
+  },
+  {
+    "id": "eco-11-06",
+    "name": "Lápices de colores",
+    "category": "Escritura y colores",
+    "code": "M25"
+  },
+  {
+    "id": "eco-11-07",
+    "name": "Lapicero táctil",
+    "category": "Escritura y colores",
+    "code": "M26"
+  },
+  {
+    "id": "eco-11-08",
+    "name": "Lapicero táctil",
+    "category": "Escritura y colores",
+    "code": "M27"
+  },
+  {
+    "id": "eco-11-09",
+    "name": "Lapicero táctil de bambú",
+    "category": "Escritura y colores",
+    "code": "M28"
+  },
+  {
+    "id": "eco-12-01",
+    "name": "Caja de colores",
+    "category": "Escritura y colores",
+    "code": "M29"
+  },
+  {
+    "id": "eco-12-02",
+    "name": "Colores con tajador",
+    "category": "Escritura y colores",
+    "code": "M30"
+  },
+  {
+    "id": "eco-12-03",
+    "name": "Caja de colores",
+    "category": "Escritura y colores",
+    "code": "M31"
+  },
+  {
+    "id": "eco-12-04",
+    "name": "Caja de colores",
+    "category": "Escritura y colores",
+    "code": "M32"
+  },
+  {
+    "id": "eco-12-05",
+    "name": "Estuche grande de colores",
+    "category": "Escritura y colores",
+    "code": "M33"
+  },
+  {
+    "id": "eco-12-06",
+    "name": "Set tubular",
+    "category": "Escritura y colores",
+    "code": "M34"
+  },
+  {
+    "id": "eco-12-07",
+    "name": "Cuaderno con cartuchera ecológica",
+    "category": "Escritura y colores",
+    "code": "M35"
+  },
+  {
+    "id": "eco-12-08",
+    "name": "Set de escritorio de tocuyo",
+    "category": "Escritura y colores",
+    "code": "M36"
+  },
+  {
+    "id": "eco-12-09",
+    "name": "Set de escritorio de yute",
+    "category": "Escritura y colores",
+    "code": "M37"
+  },
+  {
+    "id": "eco-12-10",
+    "name": "Set de corcho",
+    "category": "Escritura y colores",
+    "code": "M38"
+  },
+  {
+    "id": "eco-13-01",
+    "name": "Cartuchera de yute",
+    "category": "Tecnología y accesorios",
+    "code": "M39"
+  },
+  {
+    "id": "eco-13-02",
+    "name": "Cartuchera de corcho",
+    "category": "Tecnología y accesorios",
+    "code": "M40"
+  },
+  {
+    "id": "eco-13-03",
+    "name": "USB",
+    "category": "Tecnología y accesorios",
+    "code": "M41"
+  },
+  {
+    "id": "eco-13-04",
+    "name": "USB",
+    "category": "Tecnología y accesorios",
+    "code": "M42"
+  },
+  {
+    "id": "eco-13-05",
+    "name": "Batería portátil delgada de bambú",
+    "category": "Tecnología y accesorios",
+    "code": "M43"
+  },
+  {
+    "id": "eco-13-06",
+    "name": "Batería portátil de bambú",
+    "category": "Tecnología y accesorios",
+    "code": "M44"
+  },
+  {
+    "id": "eco-13-07",
+    "name": "Parlante Bluetooth de bambú",
+    "category": "Tecnología y accesorios",
+    "code": "M45"
+  },
+  {
+    "id": "eco-13-08",
+    "name": "Set de vino de corcho",
+    "category": "Tecnología y accesorios",
+    "code": "M46"
+  },
+  {
+    "id": "eco-13-09",
+    "name": "Mug de fibra de trigo y PVC con soporte para celular",
+    "category": "Vasos y accesorios",
+    "code": "M47"
+  },
+  {
+    "id": "eco-13-10",
+    "name": "Mug de fibra de trigo",
+    "category": "Vasos y accesorios",
+    "code": "M48"
+  },
+  {
+    "id": "eco-13-11",
+    "name": "Mug de fibra de trigo",
+    "category": "Vasos y accesorios",
+    "code": "M49"
+  },
+  {
+    "id": "eco-14-01",
+    "name": "Mug de fibra de trigo con tapa de rosca",
+    "category": "Vasos y accesorios",
+    "code": "M50"
+  },
+  {
+    "id": "eco-14-02",
+    "name": "Mug de fibra de trigo con sujetador",
+    "category": "Vasos y accesorios",
+    "code": "M51"
+  },
+  {
+    "id": "eco-14-03",
+    "name": "Mug de corcho",
+    "category": "Vasos y accesorios",
+    "code": "M52"
+  },
+  {
+    "id": "eco-14-04",
+    "name": "Sorbete de papel grueso",
+    "category": "Vasos y accesorios",
+    "code": "M53"
+  },
+  {
+    "id": "eco-14-05",
+    "name": "Sorbete de fibra de trigo",
+    "category": "Vasos y accesorios",
+    "code": "M54"
+  },
+  {
+    "id": "eco-14-06",
+    "name": "Set de cubiertos de bambú",
+    "category": "Vasos y accesorios",
+    "code": "M55"
+  },
+  {
+    "id": "eco-14-07",
+    "name": "Bolso de notex con fuelle",
+    "category": "Bolsos y mochilas",
+    "code": "M01"
+  },
+  {
+    "id": "eco-14-08",
+    "name": "Bolso mochila de tocuyo 2 en 1",
+    "category": "Bolsos y mochilas",
+    "code": "M02"
+  },
+  {
+    "id": "eco-15-01",
+    "name": "Bolso de tocuyo",
+    "category": "Bolsos y mochilas",
+    "code": "M03"
+  },
+  {
+    "id": "eco-15-02",
+    "name": "Bolso de cambrel sin fuelle",
+    "category": "Bolsos y mochilas",
+    "code": "M04"
+  },
+  {
+    "id": "eco-15-03",
+    "name": "Bolsita de notex",
+    "category": "Bolsos y mochilas",
+    "code": "M05"
+  },
+  {
+    "id": "eco-15-04",
+    "name": "Bolso cooler",
+    "category": "Bolsos y mochilas",
+    "code": "M06"
+  },
+  {
+    "id": "eco-15-05",
+    "name": "LP Cooler",
+    "category": "Bolsos y mochilas",
+    "code": "M07"
+  },
+  {
+    "id": "eco-15-06",
+    "name": "Bolso de lona",
+    "category": "Bolsos y mochilas",
+    "code": "M08"
+  },
+  {
+    "id": "eco-15-07",
+    "name": "Mochila pequeña de notex",
+    "category": "Bolsos y mochilas",
+    "code": "M09"
+  },
+  {
+    "id": "eco-15-08",
+    "name": "Bolsa de notex para residuos del auto",
+    "category": "Bolsos y mochilas",
+    "code": "M10"
+  },
+  {
+    "id": "eco-16-01",
+    "name": "Bolso de yute plastificado",
+    "category": "Bolsos y mochilas",
+    "code": "M11"
+  },
+  {
+    "id": "eco-16-02",
+    "name": "Bolso de yuco",
+    "category": "Bolsos y mochilas",
+    "code": "M11"
+  },
+  {
+    "id": "eco-16-03",
+    "name": "Mochila pequeña de nailon",
+    "category": "Bolsos y mochilas",
+    "code": "M13"
+  },
+  {
+    "id": "eco-16-04",
+    "name": "Lonchera cooler de notex",
+    "category": "Bolsos y mochilas",
+    "code": "M14"
+  },
+  {
+    "id": "eco-16-05",
+    "name": "Bolsa de fibra de felpa",
+    "category": "Bolsos y mochilas",
+    "code": "M15"
+  },
+  {
+    "id": "eco-16-06",
+    "name": "Mochila pequeña de algodón",
+    "category": "Bolsos y mochilas",
+    "code": "M16"
+  },
+  {
+    "id": "eco-16-07",
+    "name": "Mochila de notex con cinta",
+    "category": "Bolsos y mochilas",
+    "code": "M17"
+  },
+  {
+    "id": "eco-16-08",
+    "name": "Bolso de yute con malla y cierre",
+    "category": "Bolsos y mochilas",
+    "code": "M18"
+  },
+  {
+    "id": "eco-16-09",
+    "name": "Llaveros de madera",
+    "category": "Bolsos y mochilas",
+    "code": "M19"
+  }
+]
